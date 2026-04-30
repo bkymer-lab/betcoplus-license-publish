@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-04-29T22:32:02.816Z",
+  "generated_at": "2026-04-30T16:07:32.600Z",
   "source_snapshot": "betcoplus-license-20260429-223123.sqlite3",
-  "valid_until": "2026-04-30T22:32:02.816Z",
+  "valid_until": "2026-05-07T16:07:32.600Z",
   "licenses": [
     {
       "identity_hash": "dcd8834cfb098848c8a17901d125b6ccbf0dfd3b7ff0e15ee755e3c4e350f933",
@@ -101,5 +101,5 @@
       ]
     }
   ],
-  "signature": "EK8dEALs8xG72p5ZSZ83eyLcULnUp_fm9OLgWf4_KXWwC6S_jAniSAHwgzahzd38Y_90D3B2qeVIgBkymSJKUQ"
+  "signature": "_1Naqdwz2mu2VhlxxtyYycgggHRPrTNGju8BJ3pJ3ENt3IBZFsF60ikvhAiS977hXjTn0O48oMJbsDO6PdbDrg"
 }
