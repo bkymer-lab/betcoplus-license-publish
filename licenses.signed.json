@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-04-29T22:32:02.816Z",
+  "source_snapshot": "betcoplus-license-20260429-223123.sqlite3",
+  "valid_until": "2026-04-30T22:32:02.816Z",
+  "licenses": [
+    {
+      "identity_hash": "dcd8834cfb098848c8a17901d125b6ccbf0dfd3b7ff0e15ee755e3c4e350f933",
+      "active": true,
+      "expires_at": "2030-03-01",
+      "features": [
+        "*"
+      ]
+    },
+    {
+      "identity_hash": "1d9f2cc7c6c21c57f0b2bd53fb0eafc4b27c7c005c8fef21f5d610221bf028d8",
+      "active": true,
+      "expires_at": "2030-03-30",
+      "features": [
+        "*"
+      ]
+    },
+    {
+      "identity_hash": "678bc9a3bca095dcf4c8468909456b9f8c9343b190bc10875d8fcde6e5297100",
+      "active": true,
+      "expires_at": "2030-01-01",
+      "features": [
+        "*"
+      ]
+    },
+    {
+      "identity_hash": "4eaa0a05b3862180d81c1437b88cb85dca3fa19e7c386f207f429b5652d57130",
+      "active": true,
+      "expires_at": "2030-01-30",
+      "features": [
+        "*"
+      ]
+    },
+    {
+      "identity_hash": "9af6296eb3022a1d05fae44d7d30796b67ec279c6fe3e6585058f9de5398b3fc",
+      "active": true,
+      "expires_at": "2030-03-30",
+      "features": [
+        "*"
+      ]
+    },
+    {
+      "identity_hash": "20c867b9070fb8e7588e47407c6ee1d141045112fb3305b087cccd72bf9db1da",
+      "active": true,
+      "expires_at": "2030-03-03",
+      "features": [
+        "*"
+      ]
+    },
+    {
+      "identity_hash": "701c87ed3ccb2cc1a41632fa67040b2536c4a141e38b8b97a2cb50cc081a3aaf",
+      "active": true,
+      "expires_at": "2030-10-01",
+      "features": [
+        "*"
+      ]
+    },
+    {
+      "identity_hash": "d75e6f6fd2ff1d35688bd2b9174c9b0c4130f388c05cb19205521a14056fe81c",
+      "active": true,
+      "expires_at": "2030-03-01",
+      "features": [
+        "*"
+      ]
+    },
+    {
+      "identity_hash": "6e185d1e5bade1998ad41f3ee3dcb489eca4e4a14a059eb4fa148fdcc7f7a14f",
+      "active": true,
+      "expires_at": "2030-03-01",
+      "features": [
+        "*"
+      ]
+    },
+    {
+      "identity_hash": "52e4978a75c8e740c01cb38389394bc40e1f2f2a0eadaa317a3d5d515ea66e9f",
+      "active": true,
+      "expires_at": "2030-03-01",
+      "features": [
+        "*"
+      ]
+    },
+    {
+      "identity_hash": "05f0ad39db33a18c1590a0febac2a38b8400e759636b16e4c82678de211c0e54",
+      "active": true,
+      "expires_at": "2030-03-01",
+      "features": [
+        "*"
+      ]
+    },
+    {
+      "identity_hash": "f79f4352d88afedbec3917cd0008b5b076621b3f68ecb9b05426e2f06b476a16",
+      "active": true,
+      "expires_at": "2030-03-01",
+      "features": [
+        "*"
+      ]
+    }
+  ],
+  "signature": "EK8dEALs8xG72p5ZSZ83eyLcULnUp_fm9OLgWf4_KXWwC6S_jAniSAHwgzahzd38Y_90D3B2qeVIgBkymSJKUQ"
+}
